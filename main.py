@@ -413,7 +413,7 @@ def render():
         hs = fit(head, "SB", 17, cw3 - 24, 3)
         yy = block(head, "SB", hs, x + 12, ry2 + 28, cw3 - 24, leading=int(hs * 1.16))
         yy = block(body, "NR", 12, x + 12, yy + 4, cw3 - 24, fill=BODY)
-        gx, gy, gw, gh = x + 12, ry2 + rh2 - 56, cw3 - 24, 38
+        gx, gy, gw, gh = x + 12, ry2 + rh2 - 50, cw3 - 24, 32
         scene(gx, gy, gw, gh)
         rect_outline(gx, gy, gw, gh, LINE, 1)
         source(x + 12, ry2 + rh2 - 14, src)
@@ -472,7 +472,7 @@ def render():
     by, bh = 852, 142
     x = M
     rounded_rect(x, by, cw, bh, 10, fill=NAVY)
-    draw_text(x + 16, by + 12, "SB", 36, "600,000+", (246, 214, 130))
+    draw_text(x + 16, by + 10, "SB", 38, "600,000+", (246, 214, 130))
     draw_text(x + 16, by + 58, "NB", 14, "Russian troops killed in Ukraine, says MI6 chief",
               (240, 238, 230))
     block("Blaise Metreweli told the Doha Forum Russia has suffered 1.6 million "
