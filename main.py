@@ -444,7 +444,7 @@ def render():
         fill_rect(gx, gy, gw, gh, (222, 230, 242))
         for bx, bh in ((gx + 14, 26), (gx + 40, 34), (gx + 68, 22), (gx + 190, 30), (gx + 218, 24)):
             fill_rect(bx, gy + gh - bh, 20, bh, (96, 104, 122))
-        arc(gx + 130, gy + 27, 70, 200, 330, TEAL, 3)
+        arc(gx + 130, gy + 30, 26, 200, 330, TEAL, 3)
         line(gx + 232, gy + 4, gx + 176, gy + 22, RED, 3)
         bx, by = gx + 168, gy + 20
         for a in range(8):
